@@ -1,0 +1,560 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>FunctionPage</class>
+ <widget class="QWidget" name="FunctionPage">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>680</width>
+    <height>407</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout">
+   <item row="2" column="1">
+    <spacer name="verticalSpacer_2">
+     <property name="orientation">
+      <enum>Qt::Orientation::Vertical</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>40</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+   <item row="1" column="0">
+    <spacer name="horizontalSpacer">
+     <property name="orientation">
+      <enum>Qt::Orientation::Horizontal</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>37</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+   <item row="1" column="2">
+    <spacer name="horizontalSpacer_2">
+     <property name="orientation">
+      <enum>Qt::Orientation::Horizontal</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>40</width>
+       <height>20</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+   <item row="0" column="1">
+    <spacer name="verticalSpacer_3">
+     <property name="orientation">
+      <enum>Qt::Orientation::Vertical</enum>
+     </property>
+     <property name="sizeType">
+      <enum>QSizePolicy::Policy::Expanding</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>30</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+   <item row="1" column="1">
+    <widget class="QLabel" name="label">
+     <property name="font">
+      <font>
+       <family>华文行楷</family>
+       <pointsize>-1</pointsize>
+       <italic>false</italic>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: transparent;
+font: &quot;华文行楷&quot;;
+font-size: 24px;
+border: none;
+color: #333333;</string>
+     </property>
+     <property name="text">
+      <string>科学文献管理系统</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item row="3" column="1">
+    <widget class="QWidget" name="widget" native="true">
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+     <layout class="QGridLayout" name="gridLayout_2">
+      <item row="4" column="0">
+       <widget class="QPushButton" name="pushButton_4">
+        <property name="minimumSize">
+         <size>
+          <width>300</width>
+          <height>75</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">/* --- 按钮正常状态 --- */
+QPushButton {
+    /* rgba 的前三个数字 255, 255, 255 代表纯白色 */
+    /* 最后一个数字 0.7 是透明度（取值 0 到 1），0.7 表示 70% 的不透明度 */
+    background-color: rgba(255, 255, 255, 0.7); 
+    
+    /* 换成楷体 */
+    font-family: &quot;楷体&quot;, &quot;KaiTi&quot;; 
+    font-size: 16px;              /* 字体稍微调大一点更有书法感 */
+    font-weight: bold;            /* 加粗一点，让楷体更清晰 */
+    color: #333333;               /* 深灰色文字，比纯黑更柔和 */
+    
+    /* 边框和圆角修饰 */
+    border: 1px solid rgba(200, 200, 200, 0.5); /* 半透明的灰色边框 */
+    border-radius: 8px;           /* 圆角 */
+}
+
+/* --- 鼠标悬停在按钮上的状态 --- */
+QPushButton:hover {
+    /* 鼠标放上去时，透明度变低（变成 0.9），感觉按钮“亮”起来了 */
+    background-color: rgba(255, 255, 255, 0.9); 
+    border: 1px solid #409eff;    /* 边框变成主题蓝 */
+    color: #409eff;               /* 字体也变蓝 */
+}
+
+/* --- 鼠标按下按钮时的状态 --- */
+QPushButton:pressed {
+    /* 按下时背景稍微变暗变灰一点 */
+    background-color: rgba(230, 230, 230, 0.8); 
+}</string>
+        </property>
+        <property name="text">
+         <string>关键词模糊搜索</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="1">
+       <widget class="QPushButton" name="pushButton_5">
+        <property name="minimumSize">
+         <size>
+          <width>300</width>
+          <height>75</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">/* --- 按钮正常状态 --- */
+QPushButton {
+    /* rgba 的前三个数字 255, 255, 255 代表纯白色 */
+    /* 最后一个数字 0.7 是透明度（取值 0 到 1），0.7 表示 70% 的不透明度 */
+    background-color: rgba(255, 255, 255, 0.7); 
+    
+    /* 换成楷体 */
+    font-family: &quot;楷体&quot;, &quot;KaiTi&quot;; 
+    font-size: 16px;              /* 字体稍微调大一点更有书法感 */
+    font-weight: bold;            /* 加粗一点，让楷体更清晰 */
+    color: #333333;               /* 深灰色文字，比纯黑更柔和 */
+    
+    /* 边框和圆角修饰 */
+    border: 1px solid rgba(200, 200, 200, 0.5); /* 半透明的灰色边框 */
+    border-radius: 8px;           /* 圆角 */
+}
+
+/* --- 鼠标悬停在按钮上的状态 --- */
+QPushButton:hover {
+    /* 鼠标放上去时，透明度变低（变成 0.9），感觉按钮“亮”起来了 */
+    background-color: rgba(255, 255, 255, 0.9); 
+    border: 1px solid #409eff;    /* 边框变成主题蓝 */
+    color: #409eff;               /* 字体也变蓝 */
+}
+
+/* --- 鼠标按下按钮时的状态 --- */
+QPushButton:pressed {
+    /* 按下时背景稍微变暗变灰一点 */
+    background-color: rgba(230, 230, 230, 0.8); 
+}</string>
+        </property>
+        <property name="text">
+         <string>年度学术热点</string>
+        </property>
+       </widget>
+      </item>
+      <item row="6" column="1">
+       <widget class="QPushButton" name="pushButton_8">
+        <property name="minimumSize">
+         <size>
+          <width>300</width>
+          <height>75</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">/* --- 按钮正常状态 --- */
+QPushButton {
+    /* rgba 的前三个数字 255, 255, 255 代表纯白色 */
+    /* 最后一个数字 0.7 是透明度（取值 0 到 1），0.7 表示 70% 的不透明度 */
+    background-color: rgba(255, 255, 255, 0.7); 
+    
+    /* 换成楷体 */
+    font-family: &quot;楷体&quot;, &quot;KaiTi&quot;; 
+    font-size: 16px;              /* 字体稍微调大一点更有书法感 */
+    font-weight: bold;            /* 加粗一点，让楷体更清晰 */
+    color: #333333;               /* 深灰色文字，比纯黑更柔和 */
+    
+    /* 边框和圆角修饰 */
+    border: 1px solid rgba(200, 200, 200, 0.5); /* 半透明的灰色边框 */
+    border-radius: 8px;           /* 圆角 */
+}
+
+/* --- 鼠标悬停在按钮上的状态 --- */
+QPushButton:hover {
+    /* 鼠标放上去时，透明度变低（变成 0.9），感觉按钮“亮”起来了 */
+    background-color: rgba(255, 255, 255, 0.9); 
+    border: 1px solid #409eff;    /* 边框变成主题蓝 */
+    color: #409eff;               /* 字体也变蓝 */
+}
+
+/* --- 鼠标按下按钮时的状态 --- */
+QPushButton:pressed {
+    /* 按下时背景稍微变暗变灰一点 */
+    background-color: rgba(230, 230, 230, 0.8); 
+}</string>
+        </property>
+        <property name="text">
+         <string>待完成</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <spacer name="verticalSpacer_4">
+        <property name="orientation">
+         <enum>Qt::Orientation::Vertical</enum>
+        </property>
+        <property name="sizeType">
+         <enum>QSizePolicy::Policy::Fixed</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>20</width>
+          <height>10</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item row="3" column="0">
+       <spacer name="verticalSpacer_5">
+        <property name="orientation">
+         <enum>Qt::Orientation::Vertical</enum>
+        </property>
+        <property name="sizeType">
+         <enum>QSizePolicy::Policy::Fixed</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>20</width>
+          <height>10</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item row="5" column="0">
+       <spacer name="verticalSpacer_6">
+        <property name="orientation">
+         <enum>Qt::Orientation::Vertical</enum>
+        </property>
+        <property name="sizeType">
+         <enum>QSizePolicy::Policy::Fixed</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>20</width>
+          <height>10</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item row="6" column="0">
+       <widget class="QPushButton" name="pushButton_7">
+        <property name="minimumSize">
+         <size>
+          <width>300</width>
+          <height>75</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">/* --- 按钮正常状态 --- */
+QPushButton {
+    /* rgba 的前三个数字 255, 255, 255 代表纯白色 */
+    /* 最后一个数字 0.7 是透明度（取值 0 到 1），0.7 表示 70% 的不透明度 */
+    background-color: rgba(255, 255, 255, 0.7); 
+    
+    /* 换成楷体 */
+    font-family: &quot;楷体&quot;, &quot;KaiTi&quot;; 
+    font-size: 16px;              /* 字体稍微调大一点更有书法感 */
+    font-weight: bold;            /* 加粗一点，让楷体更清晰 */
+    color: #333333;               /* 深灰色文字，比纯黑更柔和 */
+    
+    /* 边框和圆角修饰 */
+    border: 1px solid rgba(200, 200, 200, 0.5); /* 半透明的灰色边框 */
+    border-radius: 8px;           /* 圆角 */
+}
+
+/* --- 鼠标悬停在按钮上的状态 --- */
+QPushButton:hover {
+    /* 鼠标放上去时，透明度变低（变成 0.9），感觉按钮“亮”起来了 */
+    background-color: rgba(255, 255, 255, 0.9); 
+    border: 1px solid #409eff;    /* 边框变成主题蓝 */
+    color: #409eff;               /* 字体也变蓝 */
+}
+
+/* --- 鼠标按下按钮时的状态 --- */
+QPushButton:pressed {
+    /* 按下时背景稍微变暗变灰一点 */
+    background-color: rgba(230, 230, 230, 0.8); 
+}</string>
+        </property>
+        <property name="text">
+         <string>待完成</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="0">
+       <widget class="QPushButton" name="pushButton">
+        <property name="minimumSize">
+         <size>
+          <width>300</width>
+          <height>75</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">/* --- 按钮正常状态 --- */
+QPushButton {
+    /* rgba 的前三个数字 255, 255, 255 代表纯白色 */
+    /* 最后一个数字 0.7 是透明度（取值 0 到 1），0.7 表示 70% 的不透明度 */
+    background-color: rgba(255, 255, 255, 0.7); 
+    
+    /* 换成楷体 */
+    font-family: &quot;楷体&quot;, &quot;KaiTi&quot;; 
+    font-size: 16px;              /* 字体稍微调大一点更有书法感 */
+    font-weight: bold;            /* 加粗一点，让楷体更清晰 */
+    color: #333333;               /* 深灰色文字，比纯黑更柔和 */
+    
+    /* 边框和圆角修饰 */
+    border: 1px solid rgba(200, 200, 200, 0.5); /* 半透明的灰色边框 */
+    border-radius: 8px;           /* 圆角 */
+}
+
+/* --- 鼠标悬停在按钮上的状态 --- */
+QPushButton:hover {
+    /* 鼠标放上去时，透明度变低（变成 0.9），感觉按钮“亮”起来了 */
+    background-color: rgba(255, 255, 255, 0.9); 
+    border: 1px solid #409eff;    /* 边框变成主题蓝 */
+    color: #409eff;               /* 字体也变蓝 */
+}
+
+/* --- 鼠标按下按钮时的状态 --- */
+QPushButton:pressed {
+    /* 按下时背景稍微变暗变灰一点 */
+    background-color: rgba(230, 230, 230, 0.8); 
+}</string>
+        </property>
+        <property name="text">
+         <string>精准文献检索</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QPushButton" name="pushButton_2">
+        <property name="minimumSize">
+         <size>
+          <width>300</width>
+          <height>75</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">/* --- 按钮正常状态 --- */
+QPushButton {
+    /* rgba 的前三个数字 255, 255, 255 代表纯白色 */
+    /* 最后一个数字 0.7 是透明度（取值 0 到 1），0.7 表示 70% 的不透明度 */
+    background-color: rgba(255, 255, 255, 0.7); 
+    
+    /* 换成楷体 */
+    font-family: &quot;楷体&quot;, &quot;KaiTi&quot;; 
+    font-size: 16px;              /* 字体稍微调大一点更有书法感 */
+    font-weight: bold;            /* 加粗一点，让楷体更清晰 */
+    color: #333333;               /* 深灰色文字，比纯黑更柔和 */
+    
+    /* 边框和圆角修饰 */
+    border: 1px solid rgba(200, 200, 200, 0.5); /* 半透明的灰色边框 */
+    border-radius: 8px;           /* 圆角 */
+}
+
+/* --- 鼠标悬停在按钮上的状态 --- */
+QPushButton:hover {
+    /* 鼠标放上去时，透明度变低（变成 0.9），感觉按钮“亮”起来了 */
+    background-color: rgba(255, 255, 255, 0.9); 
+    border: 1px solid #409eff;    /* 边框变成主题蓝 */
+    color: #409eff;               /* 字体也变蓝 */
+}
+
+/* --- 鼠标按下按钮时的状态 --- */
+QPushButton:pressed {
+    /* 按下时背景稍微变暗变灰一点 */
+    background-color: rgba(230, 230, 230, 0.8); 
+}</string>
+        </property>
+        <property name="text">
+         <string>合作关系网络</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QPushButton" name="pushButton_3">
+        <property name="minimumSize">
+         <size>
+          <width>300</width>
+          <height>75</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">/* --- 按钮正常状态 --- */
+QPushButton {
+    /* rgba 的前三个数字 255, 255, 255 代表纯白色 */
+    /* 最后一个数字 0.7 是透明度（取值 0 到 1），0.7 表示 70% 的不透明度 */
+    background-color: rgba(255, 255, 255, 0.7); 
+    
+    /* 换成楷体 */
+    font-family: &quot;楷体&quot;, &quot;KaiTi&quot;; 
+    font-size: 16px;              /* 字体稍微调大一点更有书法感 */
+    font-weight: bold;            /* 加粗一点，让楷体更清晰 */
+    color: #333333;               /* 深灰色文字，比纯黑更柔和 */
+    
+    /* 边框和圆角修饰 */
+    border: 1px solid rgba(200, 200, 200, 0.5); /* 半透明的灰色边框 */
+    border-radius: 8px;           /* 圆角 */
+}
+
+/* --- 鼠标悬停在按钮上的状态 --- */
+QPushButton:hover {
+    /* 鼠标放上去时，透明度变低（变成 0.9），感觉按钮“亮”起来了 */
+    background-color: rgba(255, 255, 255, 0.9); 
+    border: 1px solid #409eff;    /* 边框变成主题蓝 */
+    color: #409eff;               /* 字体也变蓝 */
+}
+
+/* --- 鼠标按下按钮时的状态 --- */
+QPushButton:pressed {
+    /* 按下时背景稍微变暗变灰一点 */
+    background-color: rgba(230, 230, 230, 0.8); 
+}</string>
+        </property>
+        <property name="text">
+         <string>高产作者Top100</string>
+        </property>
+       </widget>
+      </item>
+      <item row="4" column="1">
+       <widget class="QPushButton" name="pushButton_6">
+        <property name="minimumSize">
+         <size>
+          <width>300</width>
+          <height>75</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">/* --- 按钮正常状态 --- */
+QPushButton {
+    /* rgba 的前三个数字 255, 255, 255 代表纯白色 */
+    /* 最后一个数字 0.7 是透明度（取值 0 到 1），0.7 表示 70% 的不透明度 */
+    background-color: rgba(255, 255, 255, 0.7); 
+    
+    /* 换成楷体 */
+    font-family: &quot;楷体&quot;, &quot;KaiTi&quot;; 
+    font-size: 16px;              /* 字体稍微调大一点更有书法感 */
+    font-weight: bold;            /* 加粗一点，让楷体更清晰 */
+    color: #333333;               /* 深灰色文字，比纯黑更柔和 */
+    
+    /* 边框和圆角修饰 */
+    border: 1px solid rgba(200, 200, 200, 0.5); /* 半透明的灰色边框 */
+    border-radius: 8px;           /* 圆角 */
+}
+
+/* --- 鼠标悬停在按钮上的状态 --- */
+QPushButton:hover {
+    /* 鼠标放上去时，透明度变低（变成 0.9），感觉按钮“亮”起来了 */
+    background-color: rgba(255, 255, 255, 0.9); 
+    border: 1px solid #409eff;    /* 边框变成主题蓝 */
+    color: #409eff;               /* 字体也变蓝 */
+}
+
+/* --- 鼠标按下按钮时的状态 --- */
+QPushButton:pressed {
+    /* 按下时背景稍微变暗变灰一点 */
+    background-color: rgba(230, 230, 230, 0.8); 
+}</string>
+        </property>
+        <property name="text">
+         <string>合作聚团分析</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item row="4" column="1">
+    <spacer name="verticalSpacer">
+     <property name="orientation">
+      <enum>Qt::Orientation::Vertical</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>40</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+   <item row="3" column="0">
+    <spacer name="horizontalSpacer_3">
+     <property name="orientation">
+      <enum>Qt::Orientation::Horizontal</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>40</width>
+       <height>20</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+   <item row="3" column="2">
+    <spacer name="horizontalSpacer_4">
+     <property name="orientation">
+      <enum>Qt::Orientation::Horizontal</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>40</width>
+       <height>20</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
